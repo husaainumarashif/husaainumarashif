@@ -1,8 +1,18 @@
-# Hi, I'm Ashif Hussain 👋
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:2f81f7&height=200&section=header&text=Ashif%20Hussain&fontSize=50&fontColor=ffffff&animation=fadeIn" width="100%" />
 
-**AI/ML Engineer** | BCA Student at Alliance University, Bengaluru
+<div align="center">
+
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=2F81F7&center=true&vCenter=true&width=700&lines=Aspiring+AI%2FML+Engineer;Generative+AI+%7C+Deep+Learning+%7C+Machine+Learning;Python+%7C+SQL+%7C+Power+BI" alt="Typing SVG" /></a>
+
+</div>
 
 I build machine learning models and AI-powered applications. I also bring strong Data Analyst and Business Analyst skills, with SQL, Excel, and Power BI dashboards that turn data into clear, useful insights.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/husaainumarashif/husaainumarashif/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/husaainumarashif/husaainumarashif/output/github-snake.svg" />
+  <img alt="snake animation" src="https://raw.githubusercontent.com/husaainumarashif/husaainumarashif/output/github-snake.svg" />
+</picture>
 
 ## 🛠️ Tech Stack
 
@@ -30,7 +40,6 @@ I build machine learning models and AI-powered applications. I also bring strong
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
@@ -50,31 +59,32 @@ I build machine learning models and AI-powered applications. I also bring strong
 
 ## 🤖 AI / Machine Learning
 
-- **[Deep Learning Projects](https://github.com/husaainumarashif/Deep_Learning_Projects)**: GANs, VAEs, and text generation with TensorFlow/Keras and PyTorch
-- **[Generative AI](https://github.com/husaainumarashif/Generative_AI)**: assignments and projects exploring generative AI models
+- [Deep Learning Projects](https://github.com/husaainumarashif/Deep-Learning): GANs, VAEs, and text generation with TensorFlow/Keras and PyTorch
+- [Generative AI](https://github.com/husaainumarashif/Generative_AI): assignments and projects exploring generative AI models
 
 ## 📊 Data Analytics & Business Intelligence
 
-- **[Business Analytics](https://github.com/husaainumarashif/Business-Analytics)**: business analytics with Python, SQL, Power BI, and Excel, covering data cleaning, analysis, dashboards, and reporting
-- **[Statistics for Data Science](https://github.com/husaainumarashif/Statistics-for-Data-Science)**: statistical methods applied to data
-- **[Introduction to Data Science](https://github.com/husaainumarashif/Introduction-To-Data-Science3)**: data science fundamentals and practice notebooks
+- [Business Analytics](https://github.com/husaainumarashif/Business-Analytics): business analytics with Python, SQL, Power BI, and Excel, covering data cleaning, analysis, dashboards, and reporting
+- [Statistics for Data Science](https://github.com/husaainumarashif/Statistics-for-Data-Science): statistical methods applied to data
+- [Introduction to Data Science](https://github.com/husaainumarashif/Introduction-to-Data-Science): data science fundamentals and practice notebooks
 
 ## 🌐 Web Development
 
-- **[Full-Stack Development](https://github.com/husaainumarashif/Full-stack-Development)**: full stack projects using HTML, CSS, JavaScript, React, Node.js, and MongoDB
-- **[Portfolio](https://github.com/husaainumarashif/portfolio)**: my personal portfolio website built with TypeScript
-- **[My Project](https://github.com/husaainumarashif/My_Project)**: [add one line about this project]
+- [Full-Stack Development](https://github.com/husaainumarashif/Full-stack-Development): full stack projects using HTML, CSS, JavaScript, React, Node.js, and MongoDB
+- [Portfolio](https://portfolio-neon-eight-12closbau9.vercel.app): my personal portfolio website built with TypeScript
 
 ## 🐍 Programming & Practice
 
-- **[Data Structures using Python](https://github.com/husaainumarashif/Data-structure-using-python)**: data structures implemented in Python
-- **[Python Lab](https://github.com/husaainumarashif/lab_python)**: Python lab work and exercises
-- **[GeeksforGeeks Python Practice](https://github.com/husaainumarashif/geeksforgeeks-python-practice)**: Python problem-solving practice
-- **[Python HackerRank](https://github.com/husaainumarashif/python_hackerrank)**: HackerRank Python solutions
-- **[JAVA-LAB](https://github.com/husaainumarashif/JAVA-LAB)**: Java programming lab work
+- [Data Structures using Python](https://github.com/husaainumarashif/Data-Structures-using-Python): data structures implemented in Python
+- [Python Lab](https://github.com/husaainumarashif/Python-Lab): Python lab work and exercises
+- [GeeksforGeeks Python Practice](https://github.com/husaainumarashif/GeeksforGeeks-Python-Practice): Python problem-solving practice
+- [Python HackerRank](https://github.com/husaainumarashif/Python-HackerRank): HackerRank Python solutions
+- [JAVA-LAB](https://github.com/husaainumarashif/JAVA-LAB): Java programming lab work
 
 ## 📜 Certifications
 
+- Neural Networks and Deep Learning (DeepLearning.AI)
+- Introduction to Internet of Things (IIT Bombay)
 - Data Analysis with Python (IBM)
 - Statistics for Data Science with Python (IBM)
 - Programming for Everybody, Getting Started with Python (University of Michigan)
@@ -89,5 +99,7 @@ I build machine learning models and AI-powered applications. I also bring strong
 
 ## 📫 Connect with me
 
-- LinkedIn: [Ashif Hussain](https://www.linkedin.com/in/ashif-hussain-b196ab31b/)
-- Email: [razaashif395@gmail.com](mailto:razaashif395@gmail.com)
+- LinkedIn: [Ashif Hussain](https://www.linkedin.com/in/ashif-hussain-b196ab31b)
+- Email: razaashif395@gmail.com
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2f81f7,100:0d1117&height=100&section=footer" width="100%" />
